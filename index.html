@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Télécharger Vybo pour Android</title>
+<meta name="description" content="Vybo : les entrepreneurs près de chez toi, en vidéo. Télécharge l'appli Android gratuitement.">
+<meta name="theme-color" content="#FAF7F2">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vybo, les entrepreneurs près de chez toi">
+<meta property="og:description" content="Découvre les entrepreneurs de ta ville en vidéo et contacte-les sur WhatsApp. Appli Android gratuite.">
+<meta property="og:image" content="https://ouloabou-jpg.github.io/vybo.app/og.png">
+<meta property="og:url" content="https://ouloabou-jpg.github.io/vybo.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root{
+    --ground:#FAF7F2; --card:#FFFFFF; --ink:#2B2118; --muted:#7A7168; --line:#EEE8DF;
+    --accent:#F07A3A; --accent-deep:#E2582E; --accent-soft:#FDEBDD;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --ground:#15110E; --card:#211B17; --ink:#F2EBE3; --muted:#A69B90; --line:#342B25; --accent:#F3884C; --accent-deep:#E8673A; --accent-soft:#3A2619; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--ground);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.5;font-size:17px}
+  main{max-width:520px;margin:0 auto;padding:28px 20px 48px}
+  .hero{text-align:center;padding-top:12px}
+  .icon{width:96px;height:96px;border-radius:24px;box-shadow:0 10px 28px rgba(226,88,46,.28)}
+  h1{font-size:44px;line-height:1;margin:18px 0 6px;letter-spacing:-1.5px;font-weight:800}
+  h1 span{color:var(--accent)}
+  .tag{color:var(--muted);margin:0 0 22px;font-size:18px}
+  .pitch{margin:0 auto 26px;max-width:420px;font-size:18px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    min-height:60px;border-radius:18px;border:0;text-decoration:none;
+    background:linear-gradient(135deg,#FF9A55,var(--accent-deep));color:#fff;
+    font-weight:700;font-size:19px;box-shadow:0 8px 22px rgba(226,88,46,.30)}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:24px;height:24px}
+  .meta{color:var(--muted);font-size:14px;margin:10px 0 0;text-align:center}
+  .notice{display:none;margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--accent-soft);font-size:15px}
+  .notice.show{display:block}
+  .perks{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:10px}
+  .perks li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+  .perks b{display:block}
+  .perks small{color:var(--muted);font-size:15px}
+  .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:8px}
+  h2{font-size:24px;margin:40px 0 6px;letter-spacing:-.4px}
+  .sub{color:var(--muted);margin:0 0 16px;font-size:16px}
+  ol.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:12px}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px 14px 60px;position:relative}
+  ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;
+    background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:16px}
+  ol.steps b{display:block}
+  ol.steps small{color:var(--muted);font-size:15px;display:block;margin-top:2px}
+  .chip{display:inline-block;background:var(--accent-soft);border-radius:8px;padding:0 7px;font-weight:600;font-size:15px}
+  .safe{margin-top:22px;border-radius:16px;padding:16px;background:var(--accent-soft)}
+  .safe b{display:block;margin-bottom:4px}
+  .safe p{margin:0;font-size:15px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 16px;margin-top:10px}
+  summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--accent);font-weight:700}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 14px;font-size:15px;color:var(--muted)}
+  .again{margin-top:30px}
+  footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img class="icon" src="icon.png" alt="Icône de l'appli Vybo" width="96" height="96">
+    <h1>vybo<span>.</span></h1>
+    <p class="tag">Les entrepreneurs près de chez toi</p>
+    <p class="pitch">Découvre en vidéo ce que font les entrepreneurs de ta ville, inspire-toi et contacte-les directement sur WhatsApp.</p>
+
+    <a class="btn" id="dl" href="https://github.com/ouloabou-jpg/vybo.app/releases/latest/download/vybo.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+      Télécharger pour Android
+    </a>
+    <p class="meta">Gratuit · Android 7 ou plus récent · environ 55 Mo</p>
+    <p class="notice" id="ios">Vybo est pour l'instant disponible uniquement sur Android. La version iPhone arrive plus tard.</p>
+    <p class="notice" id="after">Le téléchargement a commencé. Suis les étapes ci-dessous pour installer Vybo.</p>
+  </section>
+
+  <ul class="perks">
+    <li><span class="dot"></span><div><b>Des vidéos courtes d'entrepreneurs</b><small>Commerçants, artisans, créateurs, porteurs de projet : ils montrent leur activité.</small></div></li>
+    <li><span class="dot"></span><div><b>Près de chez toi</b><small>Trouve les entrepreneurs de ta ville et de ton quartier, partout dans le monde.</small></div></li>
+    <li><span class="dot"></span><div><b>Contact direct sur WhatsApp</b><small>Une question, une commande ? Un bouton, et tu leur écris.</small></div></li>
+  </ul>
+
+  <h2>Installer en 4 étapes</h2>
+  <p class="sub">Vybo n'est pas encore sur le Play Store, l'installation se fait donc directement. Ça prend une minute.</p>
+  <ol class="steps">
+    <li><b>Appuie sur « Télécharger pour Android »</b><small>Si Chrome demande « Télécharger quand même ? », appuie sur <span class="chip">Télécharger</span>.</small></li>
+    <li><b>Ouvre le fichier vybo.apk</b><small>Touche la notification « Téléchargement terminé », ou ouvre l'appli <span class="chip">Fichiers</span> puis le dossier Téléchargements.</small></li>
+    <li><b>Autorise l'installation</b><small>Le téléphone affiche « Pour votre sécurité… ». Appuie sur <span class="chip">Paramètres</span>, active <span class="chip">Autoriser cette source</span>, puis reviens en arrière.</small></li>
+    <li><b>Appuie sur « Installer »</b><small>Puis sur <span class="chip">Ouvrir</span>. Connecte-toi avec ton adresse e-mail : tu reçois un code, c'est tout.</small></li>
+  </ol>
+
+  <div class="safe">
+    <b>Message de Play Protect ? Pas d'inquiétude.</b>
+    <p>Android affiche ce message pour toutes les applis installées en dehors du Play Store. Appuie sur <span class="chip">Plus de détails</span> puis <span class="chip">Installer quand même</span>. Si on te propose d'« envoyer l'appli pour analyse », tu peux accepter ou refuser, les deux fonctionnent.</p>
+  </div>
+
+  <h2>Questions fréquentes</h2>
+  <details><summary>Est-ce que c'est gratuit ?</summary><p>Oui, Vybo est entièrement gratuit, pour regarder comme pour publier.</p></details>
+  <details><summary>Je suis entrepreneur, comment publier ?</summary><p>Crée ton compte, choisis « Entrepreneur », indique ta ville et ton activité, puis publie ta première vidéo. Pas besoin de papiers pour commencer.</p></details>
+  <details><summary>Comment mettre à jour l'appli ?</summary><p>Reviens sur cette page et télécharge à nouveau : la nouvelle version s'installe par-dessus l'ancienne, tes données sont gardées.</p></details>
+  <details><summary>« Appli non installée » : que faire ?</summary><p>Vérifie qu'il reste au moins 200 Mo de place sur ton téléphone. Si une ancienne version de test de Vybo est installée, désinstalle-la d'abord, puis réessaie.</p></details>
+  <details><summary>Et sur iPhone ?</summary><p>Pas encore. Vybo arrive d'abord sur Android, la version iPhone suivra.</p></details>
+
+  <div class="again">
+    <a class="btn" href="https://github.com/ouloabou-jpg/vybo.app/releases/latest/download/vybo.apk" download>Télécharger Vybo</a>
+  </div>
+
+  <footer>© Vybo · Les entrepreneurs près de chez toi</footer>
+</main>
+<script>
+  if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) document.getElementById('ios').classList.add('show');
+  document.querySelectorAll('a.btn').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('after').classList.add('show'); });
+  });
+</script>
+</body>
+</html>
