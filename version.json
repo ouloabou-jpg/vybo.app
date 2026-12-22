@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
+  "versionCode": 10,
   "version": "1.0.0",
   "notes": [
-    "Choisis la couverture de tes vidéos (une image de la vidéo ou une photo)",
-    "Le champ où tu écris reste visible au-dessus du clavier",
-    "Produits et services sur ton profil"
+    "Demande ton badge Vérifié : la réponse arrive sur ton téléphone",
+    "Signale une vidéo depuis le menu « ••• »",
+    "Liste des pays sans doublons et bonne devise proposée"
   ]
 }
