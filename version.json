@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
+  "versionCode": 11,
   "version": "1.0.0",
   "notes": [
-    "Demande ton badge Vérifié : la réponse arrive sur ton téléphone",
-    "Signale une vidéo depuis le menu « ••• »",
-    "Liste des pays sans doublons et bonne devise proposée"
+    "Cherche par métier et par commune, avec des vidéos comme résultats",
+    "Donne ton avis en vidéo ou en photo, depuis les commentaires",
+    "« Je cherche… » : publie ton besoin, les entrepreneurs te répondent"
   ]
 }
