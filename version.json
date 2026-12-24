@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
+  "versionCode": 14,
   "version": "1.0.0",
   "notes": [
-    "Cherche par métier et par commune, avec des vidéos comme résultats",
-    "Donne ton avis en vidéo ou en photo, depuis les commentaires",
-    "« Je cherche… » : publie ton besoin, les entrepreneurs te répondent"
+    "Choisis ton style dans Paramètres : Classique ou Pagne",
+    "En Pagne, chaque entrepreneur a son tissu sur ses vidéos et son profil",
+    "Entrepreneur : choisis ton motif et tes couleurs dans Moi"
   ]
 }
