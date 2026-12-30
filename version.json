@@ -1,9 +1,7 @@
 {
-  "versionCode": 14,
+  "versionCode": 15,
   "version": "1.0.0",
   "notes": [
-    "Choisis ton style dans Paramètres : Classique ou Pagne",
-    "En Pagne, chaque entrepreneur a son tissu sur ses vidéos et son profil",
-    "Entrepreneur : choisis ton motif et tes couleurs dans Moi"
+    "Vidéos plus nettes dès les premières secondes"
   ]
 }
